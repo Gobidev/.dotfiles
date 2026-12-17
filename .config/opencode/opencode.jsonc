@@ -3,15 +3,19 @@
   "model": "opencode-go/deepseek-v4.1-flash",
   "small_model": "opencode-go/ox-alpha-free",
   "agent": {
+    "general": {
+      "mode": "subagent",
+      "model": "opencode-go/deepseek-v4.1-flash-fast"
+    },
     "pro": {
-      "description": "DeepSeek V4 Pro: escalate when the default model fails on hard reasoning/coding",
+      "description": "Qwen4 Max: escalate when the default model fails on hard reasoning/coding",
       "mode": "all",
-      "model": "opencode-go/deepseek-v4-pro"
+      "model": "opencode-go/qwen4-max"
     },
     "expert": {
-      "description": "Kimi K2.7 Code: coding-focused expert for expert-level coding work",
+      "description": "Kimi K3.1 Pro: coding-focused expert for expert-level coding work",
       "mode": "all",
-      "model": "opencode-go/kimi-k2.7-code"
+      "model": "opencode-go/kimi-k3.1-pro"
     },
     "multimodal": {
       "description": "GLM 5.3 Flash: natively multimodal for image/video tasks",
