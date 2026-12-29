@@ -1,11 +1,11 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "opencode-go/deepseek-v4.1-flash-fast",
+  "model": "opencode-go/deepseek-v4.1-flash",
   "small_model": "opencode-go/ox-alpha-free",
   "agent": {
     "general": {
       "mode": "subagent",
-      "model": "opencode-go/deepseek-v4.1-flash-fast"
+      "model": "opencode-go/deepseek-v4.1-flash"
     },
     "pro": {
       "description": "Qwen4 Max: escalate when the default model fails on hard reasoning/coding",
